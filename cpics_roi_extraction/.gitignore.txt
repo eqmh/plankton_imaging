@@ -1,0 +1,21 @@
+# Extracted outputs and metadata
+cpics_roi_output/
+rois/
+annotated_frames/
+roi_metadata.csv
+
+# Full-frame input folders and image formats not in parent .gitignore
+fullframe/
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+
+# YOLO model weights
+*.pt
+*.onnx
+
+# Jupyter and Python temporary files
+.ipynb_checkpoints/
+__pycache__/
+.venv/

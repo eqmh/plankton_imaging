@@ -1,0 +1,12 @@
+# Core image processing, data handling, and plotting
+opencv-python>=4.8.0
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+
+# Modern YOLO support (required only if using DETECTOR_MODE = "yolo_ultralytics")
+ultralytics>=8.0.0
+
+# Notebook environment (optional: uncomment if Jupyter is not already installed)
+# jupyter>=1.0.0
+# ipykernel>=6.0.0
